@@ -1,0 +1,94 @@
+HYDROSIGHT RIVER QUALITY SUMMARY
+==================================================
+Created      : 2026-12-23 03:33
+Period       : 2025-11-10 to 2026-09-17
+Data sources : DOE MyEQMS
+
+1. WATER QUALITY INDEX (0-100, higher is better)
+Readings 192 | median 59.0 | mean 60.58 | std dev 12.76
+Lowest 27.0 | highest 95.0
+Trend: Stable (+0.08 per 30 days)
+
+2. MEDIAN WQI, WORST FIRST
+By river:
+Sungai Air Busuk              42.5  Polluted
+Sungai Kerayong               52.0  Polluted
+Sungai Toba                   53.5  Polluted
+Sungai Keroh                  54.5  Polluted
+Sungai Batu                   57.0  Polluted
+Sungai Damansara              59.0  Polluted
+Sungai Klang                  59.0  Polluted
+Sungai Untut                  59.0  Polluted
+Sungai Gombak                 61.0  Slightly polluted
+Sungai Bunos                  66.0  Slightly polluted
+Sungai Kuyoh                  66.5  Slightly polluted
+Sungai Penchala               69.5  Slightly polluted
+By station:
+Air Busuk 2WKLG041            42.5  Polluted
+Kerayong 2BKLG013             44.5  Polluted
+Damansara 2BKLG008            50.0  Polluted
+Bunos 2WKLG006                51.5  Polluted
+Keroh 2WKLG015                51.5  Polluted
+Gombak 2WKLG018               52.0  Polluted
+Batu 2WKLG061                 53.0  Polluted
+Toba 2WKLG037                 53.5  Polluted
+Kerayong 2WKLG058             54.0  Polluted
+Klang 2WKLG004                55.0  Polluted
+Batu 2WKLG056                 55.5  Polluted
+Keroh 2WKLG048                56.5  Polluted
+Klang 2WKLG002                56.5  Polluted
+Damansara 2BKLG017            58.0  Polluted
+Damansara 2BKLG055            58.0  Polluted
+Untut 2WKLG038                59.0  Polluted
+Damansara 2BKLG009            59.5  Polluted
+Gombak 2WKLG060               59.5  Polluted
+Penchala 2BKLG019             60.0  Slightly polluted
+Klang 2WKLG003                60.5  Slightly polluted
+Kerayong 2BKLG051             61.0  Slightly polluted
+Klang 2WKLG001                61.0  Slightly polluted
+Kerayong 2WKLG046             61.5  Slightly polluted
+Bunos 2WKLG039                66.0  Slightly polluted
+Batu 2WKLG028                 66.5  Slightly polluted
+Kuyoh 2WKLG052                66.5  Slightly polluted
+Penchala 2BKLG054             67.0  Slightly polluted
+Klang 2WKLG049                69.5  Slightly polluted
+Gombak 2WKLG026               72.0  Slightly polluted
+Bunos 2WKLG043                75.0  Slightly polluted
+Penchala 2WKLG010             91.5  Clean
+Damansara 2BKLG067            92.0  Clean
+
+3. WHAT LOWERS THE WQI (median DOE sub-index, 100 is best)
+Ammonia                        0.0
+COD                           58.0
+Oxygen                        59.5
+BOD                           63.0
+Solids                        86.0
+pH                            98.0
+
+4. POLLUTION INCIDENTS
+Total: 11
+Fish deaths                      6
+Oil spill                        3
+Foam or odour                    2
+By station:
+Gombak 2WKLG026                  3
+Penchala 2BKLG054                2
+Kerayong 2WKLG058                1
+Gombak 2WKLG018                  1
+Kuyoh 2WKLG052                   1
+Damansara 2BKLG017               1
+Damansara 2BKLG055               1
+Keroh 2WKLG048                   1
+
+5. ALERTS (DOE 'Polluted' range, or worse than NWQS Class III)
+Readings with alerts: 111. The latest 10 are:
+2026-09-14  Klang 2WKLG001: WQI polluted
+2026-09-14  Klang 2WKLG002: WQI polluted
+2026-09-14  Kuyoh 2WKLG052: WQI polluted
+2026-09-15  Bunos 2WKLG006: WQI polluted
+2026-09-15  Keroh 2WKLG048: WQI polluted
+2026-09-15  Klang 2WKLG049: WQI polluted
+2026-09-17  Batu 2WKLG056: WQI polluted
+2026-09-17  Batu 2WKLG061: WQI polluted
+2026-09-17  Gombak 2WKLG018: WQI polluted
+2026-09-17  Keroh 2WKLG015: WQI polluted
