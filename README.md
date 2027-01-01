@@ -67,5 +67,5 @@ python -m unittest discover tests
 Data: see [data/SOURCES.md](data/SOURCES.md). WQI equations, status ranges and NWQS limits:
 Department of Environment Malaysia, *Environmental Quality Report 2023*, annex.
 
-An AI assistant (Claude) helped to write and explain this code. The team studied, ran
+An AI assistant helped direct our idea and explain this code. The team studied, created, ran
 and tested it.
