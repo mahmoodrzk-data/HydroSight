@@ -211,8 +211,8 @@ def filter_records(records: list[dict], river: str, date_column: str,
 def summarise(values: list[float]) -> dict:
     """Return the count, mean, median, standard deviation, minimum and maximum."""
     if len(values) == 0:
-        return {"count": 0, "mean": 0, "median": 0, "stddev": 0, 
-                "min": 0, "max": 0}
+        return {"count": 0, "mean": 0, "median": 0, "std_dev": 0, 
+                "minimum": 0, "maximum": 0}
     if len(values) == 1:
         std_dev = 0
     else:
@@ -222,8 +222,8 @@ def summarise(values: list[float]) -> dict:
         "mean": round(statistics.mean(values), 2),
         "median": round(statistics.median(values), 2),
         "std_dev": round(std_dev, 2),
-        "min": round(min(values), 2),
-        "max": round(max(values),)
+        "minimum": min(values),
+        "maximum": max(values),
     }
 
 
@@ -260,7 +260,7 @@ def median_by(readings: list[dict], column: str) -> list[tuple[str, float]]:
 def monthly_median(readings: list[dict]) -> list[tuple[str, float]]:
     """Return the median WQI of each month, in time order."""
     for reading in readings:
-        reading["month"] = reading["date"][:7]
+        reading["month"] = reading["reading_date"][:7]
     return sorted(median_by(readings, "month"))
 
 def yearly_median(yearly: list[dict], river: str) -> list[tuple[str, float]]:
@@ -309,10 +309,10 @@ def wqi_trend(readings: list[dict]) -> float:
 
 def describe_trend(slope: float) -> str:
     """Turn the trend number into words. The 0.5 cut-off is our own choice."""
-    if slope > 0.5:
+    if slope >= 0.5:
         return "Improving"
-    elif slope < -0.5:
-        return "getting worse"
+    elif slope <= -0.5:
+        return "Getting worse"
     else:
         return "Stable"
 
