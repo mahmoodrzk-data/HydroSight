@@ -88,9 +88,10 @@ def fill_table(table: ttk.Treeview, records: list[dict], id_column: str) -> None
       for name in table["columns"]:
          if record[name] is None:
             values.append("")
-      else:
-         values.append(record[name])
-      table.insert("", "end", iid=str(record[id_column]), values=values)
+         else:
+            values.append(record[name])
+      table.insert("", "end", 
+iid=str(record[id_column]), values=values)
 
 
 def draw_line_chart(canvas: tk.Canvas, points: list[tuple[str, float]]) -> None:
