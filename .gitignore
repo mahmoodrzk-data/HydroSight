@@ -1,0 +1,17 @@
+# Files that each laptop makes for itself
+__pycache__/
+.venv/
+data/*.db
+exports/*
+!exports/.gitkeep
+
+# Never upload passwords, or documents that contain student IDs
+.env
+AI_DECLARATION*
+report/
+
+# Our private study notes
+docs/0*
+
+# Our working packs, not part of the program
+team-packs/

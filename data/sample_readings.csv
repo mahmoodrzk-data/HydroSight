@@ -1,0 +1,193 @@
+﻿reading_id,station_id,reading_date,published_wqi,temperature,ph,dissolved_oxygen,bod,cod,ammonia,suspended_solids,turbidity,data_source,station,river,oxygen_index,bod_index,cod_index,ammonia_index,solids_index,ph_index,wqi,wqi_from,status,class
+61,11,2025-11-10,59.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG055,Sungai Damansara,,,,,,,59.0,Published,Polluted,III
+67,12,2025-11-10,89.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG067,Sungai Damansara,,,,,,,89.0,Published,Clean,II
+85,15,2025-11-10,54.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG017,Sungai Damansara,,,,,,,54.0,Published,Polluted,III
+19,4,2025-11-11,44.0,,,,,,,,,DOE MyEQMS,Air Busuk 2WKLG041,Sungai Air Busuk,,,,,,,44.0,Published,Polluted,IV
+49,9,2025-11-11,67.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG039,Sungai Bunos,,,,,,,67.0,Published,Slightly polluted,III
+103,18,2025-11-11,71.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG026,Sungai Gombak,,,,,,,71.0,Published,Slightly polluted,III
+181,31,2025-11-11,27.0,,,,,,,,,DOE MyEQMS,Toba 2WKLG037,Sungai Toba,,,,,,,27.0,Published,Polluted,V
+1,1,2025-11-12,73.0,,,,,,,,,DOE MyEQMS,Penchala 2WKLG010,Sungai Penchala,,,,,,,73.0,Published,Slightly polluted,III
+25,5,2025-11-12,52.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG056,Sungai Batu,,,,,,,52.0,Published,Polluted,III
+31,6,2025-11-12,42.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG061,Sungai Batu,,,,,,,42.0,Published,Polluted,IV
+79,14,2025-11-12,51.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG008,Sungai Damansara,,,,,,,51.0,Published,Polluted,IV
+91,16,2025-11-12,58.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG060,Sungai Gombak,,,,,,,58.0,Published,Polluted,III
+97,17,2025-11-12,44.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG018,Sungai Gombak,,,,,,,44.0,Published,Polluted,IV
+133,23,2025-11-12,49.0,,,,,,,,,DOE MyEQMS,Keroh 2WKLG015,Sungai Keroh,,,,,,,49.0,Published,Polluted,IV
+139,24,2025-11-12,48.0,,,,,,,,,DOE MyEQMS,Keroh 2WKLG048,Sungai Keroh,,,,,,,48.0,Published,Polluted,IV
+187,32,2025-11-12,58.0,,,,,,,,,DOE MyEQMS,Untut 2WKLG038,Sungai Untut,,,,,,,58.0,Published,Polluted,III
+13,3,2025-11-13,51.0,,,,,,,,,DOE MyEQMS,Penchala 2BKLG019,Sungai Penchala,,,,,,,51.0,Published,Polluted,IV
+145,25,2025-11-13,54.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG004,Sungai Klang,,,,,,,54.0,Published,Polluted,III
+151,26,2025-11-13,55.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG001,Sungai Klang,,,,,,,55.0,Published,Polluted,III
+157,27,2025-11-13,54.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG002,Sungai Klang,,,,,,,54.0,Published,Polluted,III
+163,28,2025-11-13,64.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG003,Sungai Klang,,,,,,,64.0,Published,Slightly polluted,III
+37,7,2025-11-14,65.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG028,Sungai Batu,,,,,,,65.0,Published,Slightly polluted,III
+7,2,2025-11-15,65.0,,,,,,,,,DOE MyEQMS,Penchala 2BKLG054,Sungai Penchala,,,,,,,65.0,Published,Slightly polluted,III
+55,10,2025-11-15,78.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG043,Sungai Bunos,,,,,,,78.0,Published,Slightly polluted,II
+121,21,2025-11-15,51.0,,,,,,,,,DOE MyEQMS,Kerayong 2WKLG058,Sungai Kerayong,,,,,,,51.0,Published,Polluted,IV
+127,22,2025-11-15,35.0,,,,,,,,,DOE MyEQMS,Kerayong 2BKLG013,Sungai Kerayong,,,,,,,35.0,Published,Polluted,IV
+43,8,2025-11-18,75.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG006,Sungai Bunos,,,,,,,75.0,Published,Slightly polluted,III
+109,19,2025-11-18,72.0,,,,,,,,,DOE MyEQMS,Kerayong 2WKLG046,Sungai Kerayong,,,,,,,72.0,Published,Slightly polluted,III
+115,20,2025-11-18,72.0,,,,,,,,,DOE MyEQMS,Kerayong 2BKLG051,Sungai Kerayong,,,,,,,72.0,Published,Slightly polluted,III
+169,29,2025-11-18,73.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG049,Sungai Klang,,,,,,,73.0,Published,Slightly polluted,III
+175,30,2025-11-18,66.0,,,,,,,,,DOE MyEQMS,Kuyoh 2WKLG052,Sungai Kuyoh,,,,,,,66.0,Published,Slightly polluted,III
+73,13,2025-11-19,62.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG009,Sungai Damansara,,,,,,,62.0,Published,Slightly polluted,III
+62,11,2026-01-09,65.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG055,Sungai Damansara,,,,,,,65.0,Published,Slightly polluted,III
+68,12,2026-01-09,94.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG067,Sungai Damansara,,,,,,,94.0,Published,Clean,I
+74,13,2026-01-09,57.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG009,Sungai Damansara,,,,,,,57.0,Published,Polluted,III
+86,15,2026-01-09,60.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG017,Sungai Damansara,,,,,,,60.0,Published,Slightly polluted,III
+8,2,2026-01-12,72.0,,,,,,,,,DOE MyEQMS,Penchala 2BKLG054,Sungai Penchala,,,,,,,72.0,Published,Slightly polluted,III
+14,3,2026-01-12,70.0,,,,,,,,,DOE MyEQMS,Penchala 2BKLG019,Sungai Penchala,,,,,,,70.0,Published,Slightly polluted,III
+80,14,2026-01-12,54.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG008,Sungai Damansara,,,,,,,54.0,Published,Polluted,III
+146,25,2026-01-12,55.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG004,Sungai Klang,,,,,,,55.0,Published,Polluted,III
+158,27,2026-01-12,58.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG002,Sungai Klang,,,,,,,58.0,Published,Polluted,III
+20,4,2026-01-13,40.0,,,,,,,,,DOE MyEQMS,Air Busuk 2WKLG041,Sungai Air Busuk,,,,,,,40.0,Published,Polluted,IV
+50,9,2026-01-13,61.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG039,Sungai Bunos,,,,,,,61.0,Published,Slightly polluted,III
+56,10,2026-01-13,72.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG043,Sungai Bunos,,,,,,,72.0,Published,Slightly polluted,III
+104,18,2026-01-13,72.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG026,Sungai Gombak,,,,,,,72.0,Published,Slightly polluted,III
+182,31,2026-01-13,59.0,,,,,,,,,DOE MyEQMS,Toba 2WKLG037,Sungai Toba,,,,,,,59.0,Published,Polluted,III
+38,7,2026-01-15,79.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG028,Sungai Batu,,,,,,,79.0,Published,Slightly polluted,II
+26,5,2026-01-17,54.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG056,Sungai Batu,,,,,,,54.0,Published,Polluted,III
+32,6,2026-01-17,50.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG061,Sungai Batu,,,,,,,50.0,Published,Polluted,IV
+110,19,2026-01-17,50.0,,,,,,,,,DOE MyEQMS,Kerayong 2WKLG046,Sungai Kerayong,,,,,,,50.0,Published,Polluted,IV
+116,20,2026-01-17,41.0,,,,,,,,,DOE MyEQMS,Kerayong 2BKLG051,Sungai Kerayong,,,,,,,41.0,Published,Polluted,IV
+134,23,2026-01-17,50.0,,,,,,,,,DOE MyEQMS,Keroh 2WKLG015,Sungai Keroh,,,,,,,50.0,Published,Polluted,IV
+152,26,2026-01-17,67.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG001,Sungai Klang,,,,,,,67.0,Published,Slightly polluted,III
+164,28,2026-01-17,58.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG003,Sungai Klang,,,,,,,58.0,Published,Polluted,III
+176,30,2026-01-17,67.0,,,,,,,,,DOE MyEQMS,Kuyoh 2WKLG052,Sungai Kuyoh,,,,,,,67.0,Published,Slightly polluted,III
+44,8,2026-01-18,48.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG006,Sungai Bunos,,,,,,,48.0,Published,Polluted,IV
+92,16,2026-01-18,51.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG060,Sungai Gombak,,,,,,,51.0,Published,Polluted,IV
+98,17,2026-01-18,55.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG018,Sungai Gombak,,,,,,,55.0,Published,Polluted,III
+122,21,2026-01-18,51.0,,,,,,,,,DOE MyEQMS,Kerayong 2WKLG058,Sungai Kerayong,,,,,,,51.0,Published,Polluted,IV
+128,22,2026-01-18,43.0,,,,,,,,,DOE MyEQMS,Kerayong 2BKLG013,Sungai Kerayong,,,,,,,43.0,Published,Polluted,IV
+170,29,2026-01-18,63.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG049,Sungai Klang,,,,,,,63.0,Published,Slightly polluted,III
+188,32,2026-01-18,49.0,,,,,,,,,DOE MyEQMS,Untut 2WKLG038,Sungai Untut,,,,,,,49.0,Published,Polluted,IV
+2,1,2026-01-20,89.0,,,,,,,,,DOE MyEQMS,Penchala 2WKLG010,Sungai Penchala,,,,,,,89.0,Published,Clean,II
+140,24,2026-01-20,49.0,,,,,,,,,DOE MyEQMS,Keroh 2WKLG048,Sungai Keroh,,,,,,,49.0,Published,Polluted,IV
+9,2,2026-03-12,58.0,,,,,,,,,DOE MyEQMS,Penchala 2BKLG054,Sungai Penchala,,,,,,,58.0,Published,Polluted,III
+15,3,2026-03-12,47.0,,,,,,,,,DOE MyEQMS,Penchala 2BKLG019,Sungai Penchala,,,,,,,47.0,Published,Polluted,IV
+63,11,2026-03-12,56.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG055,Sungai Damansara,,,,,,,56.0,Published,Polluted,III
+69,12,2026-03-12,92.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG067,Sungai Damansara,,,,,,,92.0,Published,Clean,II
+81,14,2026-03-12,49.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG008,Sungai Damansara,,,,,,,49.0,Published,Polluted,IV
+87,15,2026-03-12,59.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG017,Sungai Damansara,,,,,,,59.0,Published,Polluted,III
+147,25,2026-03-12,53.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG004,Sungai Klang,,,,,,,53.0,Published,Polluted,III
+39,7,2026-03-13,68.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG028,Sungai Batu,,,,,,,68.0,Published,Slightly polluted,III
+45,8,2026-03-14,66.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG006,Sungai Bunos,,,,,,,66.0,Published,Slightly polluted,III
+111,19,2026-03-14,64.0,,,,,,,,,DOE MyEQMS,Kerayong 2WKLG046,Sungai Kerayong,,,,,,,64.0,Published,Slightly polluted,III
+117,20,2026-03-14,57.0,,,,,,,,,DOE MyEQMS,Kerayong 2BKLG051,Sungai Kerayong,,,,,,,57.0,Published,Polluted,III
+153,26,2026-03-14,58.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG001,Sungai Klang,,,,,,,58.0,Published,Polluted,III
+159,27,2026-03-14,53.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG002,Sungai Klang,,,,,,,53.0,Published,Polluted,III
+165,28,2026-03-14,37.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG003,Sungai Klang,,,,,,,37.0,Published,Polluted,IV
+177,30,2026-03-14,64.0,,,,,,,,,DOE MyEQMS,Kuyoh 2WKLG052,Sungai Kuyoh,,,,,,,64.0,Published,Slightly polluted,III
+3,1,2026-03-15,88.0,,,,,,,,,DOE MyEQMS,Penchala 2WKLG010,Sungai Penchala,,,,,,,88.0,Published,Clean,II
+27,5,2026-03-15,58.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG056,Sungai Batu,,,,,,,58.0,Published,Polluted,III
+33,6,2026-03-15,44.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG061,Sungai Batu,,,,,,,44.0,Published,Polluted,IV
+93,16,2026-03-15,61.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG060,Sungai Gombak,,,,,,,61.0,Published,Slightly polluted,III
+99,17,2026-03-15,49.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG018,Sungai Gombak,,,,,,,49.0,Published,Polluted,IV
+135,23,2026-03-15,59.0,,,,,,,,,DOE MyEQMS,Keroh 2WKLG015,Sungai Keroh,,,,,,,59.0,Published,Polluted,III
+141,24,2026-03-15,57.0,,,,,,,,,DOE MyEQMS,Keroh 2WKLG048,Sungai Keroh,,,,,,,57.0,Published,Polluted,III
+189,32,2026-03-15,63.0,,,,,,,,,DOE MyEQMS,Untut 2WKLG038,Sungai Untut,,,,,,,63.0,Published,Slightly polluted,III
+21,4,2026-03-18,34.0,,,,,,,,,DOE MyEQMS,Air Busuk 2WKLG041,Sungai Air Busuk,,,,,,,34.0,Published,Polluted,IV
+51,9,2026-03-18,65.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG039,Sungai Bunos,,,,,,,65.0,Published,Slightly polluted,III
+57,10,2026-03-18,65.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG043,Sungai Bunos,,,,,,,65.0,Published,Slightly polluted,III
+105,18,2026-03-18,70.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG026,Sungai Gombak,,,,,,,70.0,Published,Slightly polluted,III
+129,22,2026-03-18,49.0,,,,,,,,,DOE MyEQMS,Kerayong 2BKLG013,Sungai Kerayong,,,,,,,49.0,Published,Polluted,IV
+183,31,2026-03-18,52.0,,,,,,,,,DOE MyEQMS,Toba 2WKLG037,Sungai Toba,,,,,,,52.0,Published,Polluted,III
+123,21,2026-03-24,57.0,,,,,,,,,DOE MyEQMS,Kerayong 2WKLG058,Sungai Kerayong,,,,,,,57.0,Published,Polluted,III
+171,29,2026-03-24,66.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG049,Sungai Klang,,,,,,,66.0,Published,Slightly polluted,III
+75,13,2026-03-25,69.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG009,Sungai Damansara,,,,,,,69.0,Published,Slightly polluted,III
+28,5,2026-05-09,66.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG056,Sungai Batu,,,,,,,66.0,Published,Slightly polluted,III
+34,6,2026-05-09,76.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG061,Sungai Batu,,,,,,,76.0,Published,Slightly polluted,III
+94,16,2026-05-09,69.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG060,Sungai Gombak,,,,,,,69.0,Published,Slightly polluted,III
+100,17,2026-05-09,64.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG018,Sungai Gombak,,,,,,,64.0,Published,Slightly polluted,III
+136,23,2026-05-09,65.0,,,,,,,,,DOE MyEQMS,Keroh 2WKLG015,Sungai Keroh,,,,,,,65.0,Published,Slightly polluted,III
+190,32,2026-05-09,70.0,,,,,,,,,DOE MyEQMS,Untut 2WKLG038,Sungai Untut,,,,,,,70.0,Published,Slightly polluted,III
+112,19,2026-05-11,70.0,,,,,,,,,DOE MyEQMS,Kerayong 2WKLG046,Sungai Kerayong,,,,,,,70.0,Published,Slightly polluted,III
+118,20,2026-05-11,78.0,,,,,,,,,DOE MyEQMS,Kerayong 2BKLG051,Sungai Kerayong,,,,,,,78.0,Published,Slightly polluted,II
+154,26,2026-05-11,72.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG001,Sungai Klang,,,,,,,72.0,Published,Slightly polluted,III
+160,27,2026-05-11,68.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG002,Sungai Klang,,,,,,,68.0,Published,Slightly polluted,III
+166,28,2026-05-11,72.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG003,Sungai Klang,,,,,,,72.0,Published,Slightly polluted,III
+178,30,2026-05-11,69.0,,,,,,,,,DOE MyEQMS,Kuyoh 2WKLG052,Sungai Kuyoh,,,,,,,69.0,Published,Slightly polluted,III
+4,1,2026-05-12,94.0,,,,,,,,,DOE MyEQMS,Penchala 2WKLG010,Sungai Penchala,,,,,,,94.0,Published,Clean,I
+46,8,2026-05-12,55.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG006,Sungai Bunos,,,,,,,55.0,Published,Polluted,III
+82,14,2026-05-12,61.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG008,Sungai Damansara,,,,,,,61.0,Published,Slightly polluted,III
+124,21,2026-05-12,63.0,,,,,,,,,DOE MyEQMS,Kerayong 2WKLG058,Sungai Kerayong,,,,,,,63.0,Published,Slightly polluted,III
+130,22,2026-05-12,49.0,,,,,,,,,DOE MyEQMS,Kerayong 2BKLG013,Sungai Kerayong,,,,,,,49.0,Published,Polluted,IV
+172,29,2026-05-12,77.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG049,Sungai Klang,,,,,,,77.0,Published,Slightly polluted,II
+40,7,2026-05-13,62.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG028,Sungai Batu,,,,,,,62.0,Published,Slightly polluted,III
+22,4,2026-05-14,47.0,,,,,,,,,DOE MyEQMS,Air Busuk 2WKLG041,Sungai Air Busuk,,,,,,,47.0,Published,Polluted,IV
+52,9,2026-05-14,69.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG039,Sungai Bunos,,,,,,,69.0,Published,Slightly polluted,III
+58,10,2026-05-14,79.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG043,Sungai Bunos,,,,,,,79.0,Published,Slightly polluted,II
+106,18,2026-05-14,75.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG026,Sungai Gombak,,,,,,,75.0,Published,Slightly polluted,III
+142,24,2026-05-14,69.0,,,,,,,,,DOE MyEQMS,Keroh 2WKLG048,Sungai Keroh,,,,,,,69.0,Published,Slightly polluted,III
+184,31,2026-05-14,64.0,,,,,,,,,DOE MyEQMS,Toba 2WKLG037,Sungai Toba,,,,,,,64.0,Published,Slightly polluted,III
+10,2,2026-05-16,72.0,,,,,,,,,DOE MyEQMS,Penchala 2BKLG054,Sungai Penchala,,,,,,,72.0,Published,Slightly polluted,III
+16,3,2026-05-16,69.0,,,,,,,,,DOE MyEQMS,Penchala 2BKLG019,Sungai Penchala,,,,,,,69.0,Published,Slightly polluted,III
+64,11,2026-05-16,70.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG055,Sungai Damansara,,,,,,,70.0,Published,Slightly polluted,III
+70,12,2026-05-16,92.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG067,Sungai Damansara,,,,,,,92.0,Published,Clean,II
+88,15,2026-05-16,65.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG017,Sungai Damansara,,,,,,,65.0,Published,Slightly polluted,III
+148,25,2026-05-16,66.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG004,Sungai Klang,,,,,,,66.0,Published,Slightly polluted,III
+76,13,2026-05-17,67.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG009,Sungai Damansara,,,,,,,67.0,Published,Slightly polluted,III
+65,11,2026-07-08,57.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG055,Sungai Damansara,42.0,77.0,64.0,0.0,70.0,99.0,57.0,Published,Polluted,III
+71,12,2026-07-08,92.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG067,Sungai Damansara,100.0,92.0,90.0,77.0,94.0,99.0,92.0,Published,Clean,II
+77,13,2026-07-08,57.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG009,Sungai Damansara,40.0,65.0,70.0,0.0,81.0,99.0,57.0,Published,Polluted,III
+89,15,2026-07-08,51.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG017,Sungai Damansara,0.0,83.0,54.0,0.0,94.0,100.0,51.0,Published,Polluted,IV
+5,1,2026-07-09,95.0,,,,,,,,,DOE MyEQMS,Penchala 2WKLG010,Sungai Penchala,95.0,96.0,95.0,95.0,95.0,92.0,95.0,Published,Clean,I
+23,4,2026-07-09,44.0,,,,,,,,,DOE MyEQMS,Air Busuk 2WKLG041,Sungai Air Busuk,36.0,32.0,22.0,0.0,89.0,98.0,44.0,Published,Polluted,IV
+53,9,2026-07-09,67.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG039,Sungai Bunos,74.0,55.0,69.0,13.0,95.0,97.0,67.0,Published,Slightly polluted,III
+59,10,2026-07-09,66.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG043,Sungai Bunos,74.0,58.0,62.0,10.0,94.0,99.0,66.0,Published,Slightly polluted,III
+107,18,2026-07-09,79.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG026,Sungai Gombak,77.0,83.0,80.0,47.0,88.0,99.0,79.0,Published,Slightly polluted,II
+185,31,2026-07-09,29.0,,,,,,,,,DOE MyEQMS,Toba 2WKLG037,Sungai Toba,55.0,1.0,-12.0,0.0,42.0,99.0,29.0,Published,Polluted,V
+41,7,2026-07-10,68.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG028,Sungai Batu,76.0,79.0,66.0,0.0,89.0,99.0,68.0,Published,Slightly polluted,III
+29,5,2026-07-11,55.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG056,Sungai Batu,56.0,52.0,52.0,0.0,78.0,98.0,55.0,Published,Polluted,III
+35,6,2026-07-11,56.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG061,Sungai Batu,50.0,69.0,54.0,0.0,71.0,98.0,56.0,Published,Polluted,III
+95,16,2026-07-11,56.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG060,Sungai Gombak,62.0,58.0,52.0,0.0,69.0,98.0,56.0,Published,Polluted,III
+101,17,2026-07-11,58.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG018,Sungai Gombak,66.0,46.0,52.0,17.0,76.0,99.0,58.0,Published,Polluted,III
+137,23,2026-07-11,47.0,,,,,,,,,DOE MyEQMS,Keroh 2WKLG015,Sungai Keroh,34.0,36.0,47.0,0.0,86.0,98.0,47.0,Published,Polluted,IV
+191,32,2026-07-11,53.0,,,,,,,,,DOE MyEQMS,Untut 2WKLG038,Sungai Untut,35.0,61.0,43.0,0.0,94.0,99.0,53.0,Published,Polluted,III
+11,2,2026-07-12,69.0,,,,,,,,,DOE MyEQMS,Penchala 2BKLG054,Sungai Penchala,80.0,83.0,78.0,0.0,75.0,97.0,69.0,Published,Slightly polluted,III
+17,3,2026-07-12,69.0,,,,,,,,,DOE MyEQMS,Penchala 2BKLG019,Sungai Penchala,83.0,69.0,67.0,12.0,86.0,96.0,69.0,Published,Slightly polluted,III
+83,14,2026-07-12,48.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG008,Sungai Damansara,25.0,69.0,49.0,3.0,55.0,99.0,48.0,Published,Polluted,IV
+143,24,2026-07-12,59.0,,,,,,,,,DOE MyEQMS,Keroh 2WKLG048,Sungai Keroh,69.0,52.0,49.0,0.0,88.0,98.0,59.0,Published,Polluted,III
+149,25,2026-07-12,59.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG004,Sungai Klang,48.0,65.0,64.0,0.0,86.0,98.0,59.0,Published,Polluted,III
+113,19,2026-07-14,40.0,,,,,,,,,DOE MyEQMS,Kerayong 2WKLG046,Sungai Kerayong,25.0,18.0,29.0,0.0,93.0,98.0,40.0,Published,Polluted,IV
+119,20,2026-07-14,52.0,,,,,,,,,DOE MyEQMS,Kerayong 2BKLG051,Sungai Kerayong,72.0,36.0,28.0,0.0,84.0,97.0,52.0,Published,Polluted,III
+155,26,2026-07-14,64.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG001,Sungai Klang,53.0,83.0,67.0,0.0,85.0,99.0,64.0,Published,Slightly polluted,III
+161,27,2026-07-14,59.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG002,Sungai Klang,47.0,69.0,65.0,0.0,82.0,99.0,59.0,Published,Polluted,III
+167,28,2026-07-14,61.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG003,Sungai Klang,66.0,61.0,63.0,0.0,81.0,98.0,61.0,Published,Slightly polluted,III
+173,29,2026-07-14,80.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG049,Sungai Klang,93.0,79.0,80.0,39.0,87.0,97.0,80.0,Published,Slightly polluted,II
+179,30,2026-07-14,69.0,,,,,,,,,DOE MyEQMS,Kuyoh 2WKLG052,Sungai Kuyoh,91.0,73.0,71.0,0.0,75.0,98.0,69.0,Published,Slightly polluted,III
+47,8,2026-07-16,47.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG006,Sungai Bunos,39.0,23.0,28.0,22.0,91.0,99.0,47.0,Published,Polluted,IV
+125,21,2026-07-16,52.0,,,,,,,,,DOE MyEQMS,Kerayong 2WKLG058,Sungai Kerayong,62.0,30.0,43.0,0.0,88.0,97.0,52.0,Published,Polluted,III
+131,22,2026-07-16,46.0,,,,,,,,,DOE MyEQMS,Kerayong 2BKLG013,Sungai Kerayong,57.0,12.0,27.0,0.0,93.0,98.0,46.0,Published,Polluted,IV
+24,4,2026-09-08,41.0,,,,,,,,,DOE MyEQMS,Air Busuk 2WKLG041,Sungai Air Busuk,,,,,,,41.0,Published,Polluted,IV
+54,9,2026-09-08,45.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG039,Sungai Bunos,,,,,,,45.0,Published,Polluted,IV
+60,10,2026-09-08,78.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG043,Sungai Bunos,,,,,,,78.0,Published,Slightly polluted,II
+78,13,2026-09-08,54.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG009,Sungai Damansara,,,,,,,54.0,Published,Polluted,III
+108,18,2026-09-08,72.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG026,Sungai Gombak,,,,,,,72.0,Published,Slightly polluted,III
+186,31,2026-09-08,55.0,,,,,,,,,DOE MyEQMS,Toba 2WKLG037,Sungai Toba,,,,,,,55.0,Published,Polluted,III
+18,3,2026-09-10,45.0,,,,,,,,,DOE MyEQMS,Penchala 2BKLG019,Sungai Penchala,,,,,,,45.0,Published,Polluted,IV
+66,11,2026-09-10,50.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG055,Sungai Damansara,,,,,,,50.0,Published,Polluted,IV
+72,12,2026-09-10,90.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG067,Sungai Damansara,,,,,,,90.0,Published,Clean,II
+84,14,2026-09-10,49.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG008,Sungai Damansara,,,,,,,49.0,Published,Polluted,IV
+90,15,2026-09-10,57.0,,,,,,,,,DOE MyEQMS,Damansara 2BKLG017,Sungai Damansara,,,,,,,57.0,Published,Polluted,III
+150,25,2026-09-10,55.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG004,Sungai Klang,,,,,,,55.0,Published,Polluted,III
+126,21,2026-09-11,56.0,,,,,,,,,DOE MyEQMS,Kerayong 2WKLG058,Sungai Kerayong,,,,,,,56.0,Published,Polluted,III
+132,22,2026-09-11,43.0,,,,,,,,,DOE MyEQMS,Kerayong 2BKLG013,Sungai Kerayong,,,,,,,43.0,Published,Polluted,IV
+12,2,2026-09-12,65.0,,,,,,,,,DOE MyEQMS,Penchala 2BKLG054,Sungai Penchala,,,,,,,65.0,Published,Slightly polluted,III
+114,19,2026-09-14,59.0,,,,,,,,,DOE MyEQMS,Kerayong 2WKLG046,Sungai Kerayong,,,,,,,59.0,Published,Polluted,III
+120,20,2026-09-14,65.0,,,,,,,,,DOE MyEQMS,Kerayong 2BKLG051,Sungai Kerayong,,,,,,,65.0,Published,Slightly polluted,III
+156,26,2026-09-14,54.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG001,Sungai Klang,,,,,,,54.0,Published,Polluted,III
+162,27,2026-09-14,55.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG002,Sungai Klang,,,,,,,55.0,Published,Polluted,III
+168,28,2026-09-14,60.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG003,Sungai Klang,,,,,,,60.0,Published,Slightly polluted,III
+180,30,2026-09-14,59.0,,,,,,,,,DOE MyEQMS,Kuyoh 2WKLG052,Sungai Kuyoh,,,,,,,59.0,Published,Polluted,III
+6,1,2026-09-15,95.0,,,,,,,,,DOE MyEQMS,Penchala 2WKLG010,Sungai Penchala,,,,,,,95.0,Published,Clean,I
+42,7,2026-09-15,63.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG028,Sungai Batu,,,,,,,63.0,Published,Slightly polluted,III
+48,8,2026-09-15,42.0,,,,,,,,,DOE MyEQMS,Bunos 2WKLG006,Sungai Bunos,,,,,,,42.0,Published,Polluted,IV
+144,24,2026-09-15,56.0,,,,,,,,,DOE MyEQMS,Keroh 2WKLG048,Sungai Keroh,,,,,,,56.0,Published,Polluted,III
+174,29,2026-09-15,59.0,,,,,,,,,DOE MyEQMS,Klang 2WKLG049,Sungai Klang,,,,,,,59.0,Published,Polluted,III
+30,5,2026-09-17,56.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG056,Sungai Batu,,,,,,,56.0,Published,Polluted,III
+36,6,2026-09-17,56.0,,,,,,,,,DOE MyEQMS,Batu 2WKLG061,Sungai Batu,,,,,,,56.0,Published,Polluted,III
+96,16,2026-09-17,61.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG060,Sungai Gombak,,,,,,,61.0,Published,Slightly polluted,III
+102,17,2026-09-17,48.0,,,,,,,,,DOE MyEQMS,Gombak 2WKLG018,Sungai Gombak,,,,,,,48.0,Published,Polluted,IV
+138,23,2026-09-17,53.0,,,,,,,,,DOE MyEQMS,Keroh 2WKLG015,Sungai Keroh,,,,,,,53.0,Published,Polluted,III
+192,32,2026-09-17,60.0,,,,,,,,,DOE MyEQMS,Untut 2WKLG038,Sungai Untut,,,,,,,60.0,Published,Slightly polluted,III
